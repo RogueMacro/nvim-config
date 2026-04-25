@@ -1,6 +1,7 @@
--- bootstrap lazy.nvim, LazyVim and your plugins
 require("config.lazy")
---require('mini.animate').setup()
-require("nvim-web-devicons")
---require("fzf-lua").setup()
-vim.g.lazyvim_rust_diagnostics = "bacon-ls"
+require("mini.animate").setup()
+require("fzf-lua").setup()
+
+vim.opt.swapfile = false
+
+vim.cmd("colorscheme catppuccin-macchiato")

@@ -1,2 +1,4 @@
-return {}
---return { "echasnovski/mini.animate", version = false }
+if false then
+  return {}
+end
+return { "nvim-mini/mini.animate", version = false }
